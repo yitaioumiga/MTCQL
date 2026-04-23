@@ -1,0 +1,74 @@
+{
+  "agent": "R1-事实核查Agent",
+  "timestamp": "2026-04-22 12:00",
+  "fact_check": "PASS",
+  "triggered_items": [],
+  "detail_checks": {
+    "G1_虚构事实": {
+      "status": "PASS",
+      "evidence": "文章中所有人名、事件、概念均有据可查。乔治·米勒（George Miller）确为心理学家，1956年确实发表了《神奇的数字7±2》（The Magical Number Seven, Plus or Minus Two）经典论文，发表于Psychological Review。认知负荷理论（Cognitive Load Theory）由John Sweller于1988年提出，核心观点确为工作记忆容量有限、超载时学习崩溃。布罗卡氏区（Broca's area）确为大脑语言运动区。前额叶皮层、杏仁核、默认模式网络均为真实神经科学概念。"
+    },
+    "G2_证据断链": {
+      "status": "PASS",
+      "evidence": "核心论断均有支撑：'认知带宽错配'由Miller's Law和认知负荷理论双重支撑；'收藏=多巴胺错觉'有神经科学依据；DICE四步方法每步均有触发场景+动作+时间+退路的完整论证链。"
+    },
+    "G3_元指令泄漏": {
+      "status": "PASS",
+      "evidence": "正文无'输出要求/验收标准/主问题/给读者信息'等提示词语。全文搜索确认零命中。"
+    },
+    "G4_结构崩坏": {
+      "status": "PASS",
+      "evidence": "Markdown结构完整，标题层级清晰（H1→H2→加粗段落），7段强制结构齐全，段落完整可读。"
+    },
+    "G5_原始材料泄漏": {
+      "status": "PASS",
+      "evidence": "正文无'原始材料''素材中''根据素材'等表述。上轮R2指出的第37行'原始材料里有一套...'已修改为'有一套把DICE模型和输入-加工-输出融合的框架'，成功消除泄漏。全文Grep搜索确认正文零命中。"
+    },
+    "P1_立场偏激": {
+      "status": "PASS",
+      "evidence": "文章立场为'同行者'视角，不偏激不煽动对立。对信息节食法和知识库法的批评有理有据，未嘲讽读者。"
+    },
+    "P2_明显AI代写": {
+      "status": "PASS",
+      "evidence": "去AI腔表现良好：无'总而言之''不可否认'等AI套话，'不是...而是...'精确3次（<=3），破折号约7个（<=8），反问句0个，设问句约1处。有个人风格印记（三态比喻、身体经验关联法、冻疮/乐高等独特类比）。"
+    },
+    "P3_通篇说教": {
+      "status": "PASS",
+      "evidence": "正文无'你应该/你必须/一定要'等训话句（Grep确认正文零命中）。方法论段（第47-89行）提供完整可执行步骤，非训诫式口吻。"
+    },
+    "P4_论据失实或抄袭": {
+      "status": "PASS",
+      "evidence": "19处素材引用与原始材料高度一致，无虚构或歪曲。乔布斯'drop out'、布罗卡氏区、前额叶皮层等引用准确。新增的Miller's Law和认知负荷理论为公开可验证的学术知识，非抄袭。"
+    },
+    "P5_说教腔重": {
+      "status": "PASS",
+      "evidence": "全文语气为'同行者'视角，用'你'代入但不说教。无'你应该''你必须''一定要'句式。"
+    },
+    "P6_无降级动作": {
+      "status": "PASS",
+      "evidence": "含2条降级动作（第91-95行）：降级动作一（看最后一段第一句话）和降级动作二（冷水冲手腕）。另含2条边界声明（第97-99行）。"
+    },
+    "P7_低级错误": {
+      "status": "PASS",
+      "evidence": "格式规范，Markdown层级清晰。未发现错别字。正文中无代码块和表格（仅在自检清单部分使用，不影响正文阅读）。"
+    }
+  },
+  "key_fact_verifications": {
+    "Miller_Law_1956": {
+      "claim": "心理学家乔治·米勒在1956年发表过一篇经典论文，题目就叫《神奇的数字7±2》。他发现，人的工作记忆一次只能同时处理大约7个信息单元",
+      "verdict": "VERIFIED",
+      "source": "George A. Miller (1956), 'The Magical Number Seven, Plus or Minus Two: Some Limits on Our Capacity for Processing Information', Psychological Review, 63(2), 81-97. 论文确实发表于1956年，核心发现为工作记忆容量约7±2个信息单元。"
+    },
+    "cognitive_load_theory": {
+      "claim": "后来的认知负荷理论进一步证实，当大脑同时面对的信息量超过工作记忆容量时，结果只有一个：全部崩溃",
+      "verdict": "VERIFIED",
+      "source": "John Sweller (1988) 提出认知负荷理论（Cognitive Load Theory），核心前提为工作记忆容量和持续时间极其有限，超载时学习/处理崩溃。该理论是教育心理学最具影响力的框架之一。"
+    },
+    "broca_area": {
+      "claim": "质疑-反驳的发声过程，调动了布罗卡氏区——大脑的语言运动区",
+      "verdict": "VERIFIED",
+      "source": "布罗卡氏区（Broca's area）位于大脑额叶，确实负责语言产生和发音运动控制。"
+    }
+  },
+  "summary": "全部11项一票否决项（G1-G5, P1-P7）均未命中。新增的认知科学引用（Miller's Law 1956、认知负荷理论）经交叉验证均为事实准确。上轮G5原始材料泄漏问题已修复。R1事实核查通过。"
+}

@@ -1,0 +1,53 @@
+{
+  "agent": "R4-评级判定Agent",
+  "timestamp": "2026-04-22 12:00",
+  "article": "DICE深度消化系统_第二版",
+  "r1_result": {
+    "fact_check": "PASS",
+    "veto_items_triggered": 0,
+    "key_findings": "全部11项一票否决项（G1-G5, P1-P7）均未命中。新增认知科学引用（Miller's Law 1956、认知负荷理论）经交叉验证事实准确。上轮G5原始材料泄漏已修复。"
+  },
+  "r3_result": {
+    "total_score": 92,
+    "grade": "A",
+    "dimension_scores": {
+      "维度1_开头场景代入力": 7,
+      "维度2_核心逻辑": 17,
+      "维度3_价值传递": 16,
+      "维度4_硬核事实": 12,
+      "维度5_情感共鸣度": 9,
+      "维度6_结构完整性": 9,
+      "维度7_语言逻辑性": 9,
+      "维度8_语言质感": 7,
+      "维度9_结尾收束力": 6
+    },
+    "change_from_r2": "+6",
+    "key_improvements": [
+      "核心逻辑论证厚度提升：Miller's Law + 认知负荷理论双重学术支撑（+2）",
+      "硬核事实满分：新增两个可验证学术来源（+1）",
+      "情感共鸣度提升：深夜刷手机收藏夹叙事锚点（+1）",
+      "语言逻辑性提升：消除原始材料叙事破绽（+1）",
+      "结尾收束力满分：锁屏壁纸仪式化动作（+1）"
+    ]
+  },
+  "r4_verdict": {
+    "pass_threshold": 90,
+    "actual_score": 92,
+    "veto_check": "PASS",
+    "final_grade": "A",
+    "is_passed": true,
+    "pass_condition_1_no_veto": true,
+    "pass_condition_2_score_ge_90": true,
+    "recommendation": "通过自审，建议进入人工终审后发布"
+  },
+  "comparison_with_previous": {
+    "r2_score": 86,
+    "r3_score": 92,
+    "improvement": "+6",
+    "r2_grade": "B",
+    "r3_grade": "A",
+    "grade_upgrade": true,
+    "threshold_met": true
+  },
+  "summary": "第二版总分92/100，评级A级，通过门槛（>=90）。较第一版86分提升6分，评级从B升至A。R1事实核查通过（11项否决项零命中），R3差异评审确认5个维度中有4个获得提升。文章达到人工终审发布标准。"
+}
